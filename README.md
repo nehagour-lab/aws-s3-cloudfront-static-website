@@ -58,7 +58,3 @@ Visitor → Amazon CloudFront → Origin Access Control (OAC) → Private Amazon
 ## Cleanup
 
 To avoid ongoing AWS charges after completing the project, disable and delete the CloudFront distribution, then empty and delete the S3 bucket when it is no longer needed.
-
-## Author
-
-AWS Cloud Engineer Portfolio Project
